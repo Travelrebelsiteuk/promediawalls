@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro Media Walls | Bespoke Media Wall Installations London & Essex</title>
+
+<meta name="description" content="Luxury bespoke media wall installations across London, Essex and surrounding areas. Custom media walls, fireplaces, LED lighting and premium finishes.">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--gold:#D4AF37;
+--gold-hover:#E5C55C;
+--black:#0A0A0A;
+--dark:#141414;
+--card:#1B1B1B;
+--text:#ffffff;
+--muted:#B8B8B8;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:var(--black);
+color:var(--text);
+line-height:1.7;
+overflow-x:hidden;
+}
+
+h1,h2,h3,h4{
+font-family:'Playfair Display',serif;
+font-weight:700;
+}
+
+.container{
+width:90%;
+max-width:1300px;
+margin:auto;
+}
+
+section{
+padding:100px 0;
+}
+
+.gold{
+color:var(--gold);
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:var(--gold);
+color:#000;
+font-weight:700;
+text-decoration:none;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+background:var(--gold-hover);
+transform:translateY(-3px);
+}
+
+.btn-outline{
+background:transparent;
+border:2px solid var(--gold);
+color:white;
+}
+
+.btn-outline:hover{
+background:var(--gold);
+color:black;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,.95);
+backdrop-filter:blur(12px);
+z-index:1000;
+border-bottom:1px solid rgba(212,175,55,.15);
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+font-family:'Playfair Display';
+}
+
+.logo span{
+color:var(--gold);
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+transition:.3s;
+font-size:.95rem;
+}
+
+.nav-links a:hover{
+color:var(--gold);
+}
+
+.mobile-toggle{
+display:none;
+font-size:2rem;
+cursor:pointer;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.8)),
+url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:850px;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:20px;
+line-height:1.1;
+}
+
+.hero p{
+font-size:1.2rem;
+color:var(--muted);
+margin-bottom:40px;
+}
+
+.hero-buttons{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.trust-bar{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:20px;
+text-align:center;
+padding:35px 0;
+background:var(--dark);
+}
+
+.trust-item{
+font-weight:600;
+}
+
+.section-title{
+font-size:3rem;
+margin-bottom:25px;
+text-align:center;
+}
+
+.section-sub{
+text-align:center;
+max-width:800px;
+margin:auto auto 60px;
+color:var(--muted);
+}
+
+.grid-3{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.card{
+background:var(--card);
+padding:35px;
+border-radius:20px;
+border:1px solid rgba(212,175,55,.15);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:var(--gold);
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+.services .card{
+text-align:center;
+}
+
+.projects{
+background:var(--dark);
+}
+
+.project-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.project{
+position:relative;
+overflow:hidden;
+border-radius:20px;
+}
+
+.project img{
+width:100%;
+height:350px;
+object-fit:cover;
+transition:.5s;
+}
+
+.project:hover img{
+transform:scale(1.08);
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:linear-gradient(to top, rgba(0,0,0,.95), transparent);
+display:flex;
+align-items:flex-end;
+padding:25px;
+}
+
+.process-grid{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:20px;
+}
+
+.step{
+background:var(--card);
+padding:25px;
+text-align:center;
+border-radius:15px;
+}
+
+.step-number{
+font-size:2rem;
+color:var(--gold);
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.about-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.about-image img{
+width:100%;
+border-radius:20px;
+}
+
+.areas{
+background:var(--dark);
+}
+
+.area-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.faq-item{
+background:var(--card);
+padding:25px;
+margin-bottom:15px;
+border-radius:12px;
+}
+
+.faq-item h4{
+margin-bottom:10px;
+color:var(--gold);
+}
+
+.testimonials{
+background:var(--dark);
+}
+
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,
+textarea,
+select{
+padding:16px;
+background:#111;
+border:1px solid #333;
+color:white;
+border-radius:10px;
+}
+
+textarea{
+min-height:150px;
+resize:vertical;
+}
+
+footer{
+background:#050505;
+padding:60px 0;
+text-align:center;
+}
+
+footer p{
+color:var(--muted);
+}
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.floating-btn{
+position:fixed;
+bottom:25px;
+right:25px;
+background:var(--gold);
+color:black;
+padding:15px 25px;
+border-radius:50px;
+text-decoration:none;
+font-weight:700;
+z-index:1000;
+box-shadow:0 10px 25px rgba(212,175,55,.35);
+}
+
+@media(max-width:1000px){
+
+.grid-3,
+.project-grid,
+.area-grid,
+.process-grid,
+.contact-grid,
+.about-grid{
+grid-template-columns:1fr;
+}
+
+.trust-bar{
+grid-template-columns:1fr 1fr;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+.nav-links{
+position:absolute;
+top:100%;
+left:0;
+right:0;
+background:black;
+flex-direction:column;
+padding:30px;
+display:none;
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.mobile-toggle{
+display:block;
+}
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="container navbar">
+
+<div class="logo">
+Pro <span>Media Walls</span>
+</div>
+
+<div class="mobile-toggle" id="toggle">
+☰
+</div>
+
+<nav class="nav-links" id="nav">
+<a href="#home">Home</a>
+<a href="#services">Media Walls</a>
+<a href="#projects">Projects</a>
+<a href="#process">Process</a>
+<a href="#about">Who We Are</a>
+<a href="#areas">Areas</a>
+<a href="#faq">FAQs</a>
+<a href="#contact">Enquiries</a>
+</nav>
+
+</div>
+</header>
+
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<h1>
+Luxury Media Walls Built For Modern Living
+</h1>
+
+<p>
+Transform your home with bespoke media wall installations across London, Essex and surrounding areas. Premium craftsmanship, integrated fireplaces, ambient lighting and flawless finishes.
+</p>
+
+<div class="hero-buttons">
+<a href="#contact" class="btn">Get A Free Quote</a>
+<a href="#projects" class="btn btn-outline">View Projects</a>
+</div>
+
+</div>
+</section>
+
+<div class="trust-bar">
+<div class="trust-item">✓ Bespoke Designs</div>
+<div class="trust-item">✓ Premium Materials</div>
+<div class="trust-item">✓ Fireplace Integration</div>
+<div class="trust-item">✓ LED Lighting</div>
+<div class="trust-item">✓ Free Consultation</div>
+</div>
+
+<section class="fade">
+<div class="container">
+<h2 class="section-title">Create A Stunning Centrepiece</h2>
+<p class="section-sub">
+Your television should be more than a screen on a wall. We design and install luxury media walls that combine style, functionality and craftsmanship to transform your living space.
+</p>
+</div>
+</section>
+
+<section class="services fade" id="services">
+<div class="container">
+
+<h2 class="section-title">
+Our Media Wall Services
+</h2>
+
+<div class="grid-3">
+
+<div class="card">
+<h3>Fireplace Media Walls</h3>
+<p>Integrated electric fireplaces with stunning feature-wall designs.</p>
+</div>
+
+<div class="card">
+<h3>Luxury Media Walls</h3>
+<p>Premium finishes, decorative panelling and bespoke shelving.</p>
+</div>
+
+<div class="card">
+<h3>LED Feature Walls</h3>
+<p>Ambient lighting systems designed to elevate your space.</p>
+</div>
+
+<div class="card">
+<h3>Floating Shelving</h3>
+<p>Modern storage and display solutions built seamlessly into your wall.</p>
+</div>
+
+<div class="card">
+<h3>TV Recess Installations</h3>
+<p>Clean integrated designs with hidden cable management.</p>
+</div>
+
+<div class="card">
+<h3>Complete Room Transformations</h3>
+<p>From design through installation and decorating.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="projects fade" id="projects">
+
+<div class="container">
+
+<h2 class="section-title">Our Recent Projects</h2>
+
+<div class="project-grid">
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80">
+<div class="overlay">
+<h3>Luxury Fireplace Installation</h3>
+</div>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80">
+<div class="overlay">
+<h3>Modern LED Feature Wall</h3>
+</div>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80">
+<div class="overlay">
+<h3>Contemporary Media Suite</h3>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="fade" id="process">
+<div class="container">
+
+<h2 class="section-title">Our Process</h2>
+
+<div class="process-grid">
+
+<div class="step">
+<div class="step-number">1</div>
+Consultation
+</div>
+
+<div class="step">
+<div class="step-number">2</div>
+Design
+</div>
+
+<div class="step">
+<div class="step-number">3</div>
+Planning
+</div>
+
+<div class="step">
+<div class="step-number">4</div>
+Installation
+</div>
+
+<div class="step">
+<div class="step-number">5</div>
+Completion
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="fade" id="about">
+
+<div class="container">
+
+<div class="about-grid">
+
+<div>
+<h2>Who We Are</h2>
+
+<p>
+Pro Media Walls specialises in designing and building bespoke media walls throughout London, Essex and surrounding counties.
+</p>
+
+<br>
+
+<p>
+Our reputation is built on exceptional workmanship, attention to detail and customer satisfaction. Every installation is tailored to your home, lifestyle and vision.
+</p>
+
+<br>
+
+<p>
+From luxury fireplace media walls to contemporary entertainment centres, we deliver premium results that add value and style to your property.
+</p>
+
+</div>
+
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80">
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="areas fade" id="areas">
+
+<div class="container">
+
+<h2 class="section-title">Areas We Cover</h2>
+
+<div class="area-grid">
+
+<div class="card">
+<h3>Essex</h3>
+<p>Chelmsford, Brentwood, Basildon, Wickford, Billericay, Rayleigh, Southend and surrounding areas.</p>
+</div>
+
+<div class="card">
+<h3>London</h3>
+<p>East London, North London, South London, West London and Central London.</p>
+</div>
+
+<div class="card">
+<h3>Additional Coverage</h3>
+<p>Kent, Hertfordshire, Surrey and neighbouring counties.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="fade">
+
+<div class="container">
+
+<h2 class="section-title">What Customers Say</h2>
+
+<div class="grid-3">
+
+<div class="card">
+★★★★★
+<br><br>
+"The quality exceeded our expectations. The media wall completely transformed our living room."
+</div>
+
+<div class="card">
+★★★★★
+<br><br>
+"Professional from start to finish. Excellent communication and workmanship."
+</div>
+
+<div class="card">
+★★★★★
+<br><br>
+"The finished result looks incredible. We receive compliments from everyone who visits."
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="fade" id="faq">
+
+<div class="container">
+
+<h2 class="section-title">Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<h4>How much does a media wall cost?</h4>
+<p>Pricing depends on size, features and finishes. Contact us for a free quotation.</p>
+</div>
+
+<div class="faq-item">
+<h4>How long does installation take?</h4>
+<p>Most installations are completed within 2–5 days.</p>
+</div>
+
+<div class="faq-item">
+<h4>Can you install fireplaces?</h4>
+<p>Yes. We regularly integrate electric fireplaces into media wall designs.</p>
+</div>
+
+<div class="faq-item">
+<h4>Do you provide LED lighting?</h4>
+<p>Yes. We offer a variety of integrated LED lighting options.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="container">
+
+<h2 class="section-title">
+Request Your Free Quote
+</h2>
+
+<div class="contact-grid">
+
+<div>
+
+<h3>Get In Touch</h3>
+
+<p>
+Tell us about your project and we'll provide a free no-obligation quotation.
+</p>
+
+<br>
+
+<p><strong>Phone:</strong> 01234 567890</p>
+<p><strong>Email:</strong> info@promediawalls.co.uk</p>
+<p><strong>Hours:</strong> Mon–Sat | 8am–6pm</p>
+
+</div>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<input type="text" placeholder="Postcode">
+
+<select>
+<option>Project Type</option>
+<option>Media Wall</option>
+<option>Fireplace Media Wall</option>
+<option>Luxury Installation</option>
+</select>
+
+<textarea placeholder="Tell us about your project"></textarea>
+
+<button class="btn" type="submit">
+Get My Free Quote
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<h2 class="gold">Pro Media Walls</h2>
+
+<br>
+
+<p>
+Luxury Bespoke Media Wall Specialists Across London, Essex & Surrounding Areas
+</p>
+
+<br>
+
+<p>
+© 2026 Pro Media Walls. All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+<a href="#contact" class="floating-btn">
+Free Quote
+</a>
+
+<script>
+
+const toggle = document.getElementById("toggle");
+const nav = document.getElementById("nav");
+
+toggle.addEventListener("click",()=>{
+nav.classList.toggle("active");
+});
+
+const observer = new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+},{threshold:0.15});
+
+document.querySelectorAll(".fade").forEach(el=>{
+observer.observe(el);
+});
+
+</script>
+
+</body>
+</html>
